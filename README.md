@@ -1,4 +1,4 @@
-# Pre-Market Opening Price Anomaly Detector
+# Opening Anomaly Detector
 
 
 ## Overview
